@@ -1,0 +1,17 @@
+# Secrets
+.env
+
+# Generated packages and import state
+out/
+*.xar
+
+# Site-specific home page configurations
+home_config/
+
+# Extraction data
+/discovery_output*/
+
+# Python
+__pycache__/
+*.pyc
+.venv/

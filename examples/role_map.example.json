@@ -1,0 +1,5 @@
+{
+  "Contributors - no delete": ["view", "comment", "edit"],
+  "Readers - extended": ["view", "comment"],
+  "Site owners - custom": ["view", "comment", "edit", "delete", "admin"]
+}

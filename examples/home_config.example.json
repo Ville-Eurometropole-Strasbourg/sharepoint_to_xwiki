@@ -1,0 +1,31 @@
+{
+  "title": "Intranet",
+  "subtitle": ["Information systems", "department"],
+  "badge": "Archive",
+  "nav": [
+    {"label": "Home", "url": ""},
+    {"label": "Directory", "url": "https://directory.example.org"},
+    {"label": "Help desk", "url": "https://helpdesk.example.org"}
+  ],
+  "news_list": "Announcements",
+  "news_count": 8,
+  "links_panel": {
+    "title": "Application status",
+    "links": [
+      {"label": "Mail", "url": "https://status.example.org/mail"},
+      {"label": "ERP", "url": "https://status.example.org/erp"}
+    ]
+  },
+  "recent_count": 10,
+  "shortcuts_list": "Shortcuts",
+  "blocks": [
+    {"title": "Open incidents", "list": "Incidents", "count": 5, "exclude_status": ["Closed"]}
+  ],
+  "colors": {
+    "accent": "#3a6ea5",
+    "link": "#1e73be",
+    "tag": "#1e8bc3",
+    "badge": "#c62828",
+    "tiles": ["#1ea6dc", "#e1497b", "#f39200", "#5a9e2f"]
+  }
+}

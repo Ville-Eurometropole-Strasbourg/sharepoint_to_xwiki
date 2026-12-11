@@ -1,0 +1,32 @@
+# Local XWiki for tests: throwaway credentials, do not expose this instance.
+services:
+  xwiki-db:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      - POSTGRES_PASSWORD=xwiki
+      - POSTGRES_USER=xwiki
+      - POSTGRES_DB=xwiki
+      - POSTGRES_INITDB_ARGS=--encoding=UTF8 --locale=C
+    volumes:
+      - xwiki-postgres-data:/var/lib/postgresql/data
+
+  xwiki:
+    image: xwiki:lts-postgres-tomcat
+    restart: unless-stopped
+    depends_on:
+      - xwiki-db
+    ports:
+      - "127.0.0.1:8090:8080"
+    environment:
+      - DB_USER=xwiki
+      - DB_PASSWORD=xwiki
+      - DB_DATABASE=xwiki
+      - DB_HOST=xwiki-db
+      - JAVA_OPTS=-Xmx4g
+    volumes:
+      - xwiki-data:/usr/local/xwiki
+
+volumes:
+  xwiki-postgres-data: {}
+  xwiki-data: {}
